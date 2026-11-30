@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: academie-api
+  profiles:
+    active: dev
+  jpa:
+    open-in-view: false
+server:
+  port: 8080
+app:
+  academie:
+    nom: Supdeco Academie API
+    annee-universitaire: 2026-2027
